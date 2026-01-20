@@ -1,0 +1,18 @@
+<!ELEMENT katalog (info_sumaryczne, pliki?, podkatalogi?)>
+<!ATTLIST katalog nazwa CDATA #REQUIRED>
+
+<!ELEMENT info_sumaryczne (rozmiar, czas_utworzenia, ilosc_plikow, ilosc_podkatalogow)>
+<!ELEMENT rozmiar (#PCDATA)>
+<!ATTLIST rozmiar jedn CDATA #IMPLIED>
+<!ELEMENT czas_utworzenia (#PCDATA)>
+<!ELEMENT ilosc_plikow (#PCDATA)>
+<!ELEMENT ilosc_podkatalogow (#PCDATA)>
+
+<!ELEMENT pliki (plik*)>
+<!ELEMENT plik EMPTY>
+<!ATTLIST plik 
+    nazwa CDATA #REQUIRED
+    rozmiar CDATA #REQUIRED
+    atrybuty CDATA #IMPLIED>
+
+<!ELEMENT podkatalogi (katalog*)>

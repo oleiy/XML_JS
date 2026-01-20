@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblioteka [
+    <!ELEMENT biblioteka (ksiazka+)>
+    <!ELEMENT ksiazka (autor+, tytul, podtytul?, wydanie, isbn)>
+    <!ELEMENT autor (imie, nazwisko)>
+    <!ELEMENT imie (#PCDATA)>
+    <!ELEMENT nazwisko (#PCDATA)>
+    <!ELEMENT tytul (#PCDATA)>
+    <!ELEMENT podtytul (#PCDATA)>
+    <!ELEMENT wydanie (wydawnictwo, rok, numer, miejscowosc)>
+    <!ELEMENT wydawnictwo (#PCDATA)>
+    <!ELEMENT rok (#PCDATA)>
+    <!ELEMENT numer (#PCDATA)>
+    <!ELEMENT miejscowosc (#PCDATA)>
+    <!ELEMENT isbn (#PCDATA)>
+]>
+
+<biblioteka>
+    <ksiazka>
+        <autor>
+            <imie>Andrzej</imie>
+            <nazwisko>Sapkowski</nazwisko>
+        </autor>
+        <tytul>Wiedźmin</tytul>
+        <podtytul>Miecz przeznaczenia</podtytul>
+        <wydanie>
+            <wydawnictwo>superNOWA</wydawnictwo>
+            <rok>1992</rok>
+            <numer>1</numer>
+            <miejscowosc>Warszawa</miejscowosc>
+        </wydanie>
+        <isbn>978-83-7578-064-2</isbn>
+    </ksiazka>
+</biblioteka>

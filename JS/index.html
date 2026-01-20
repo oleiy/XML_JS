@@ -1,0 +1,133 @@
+<html>
+  <head>
+    <title>Javascript</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=windows-1250" />
+    <script src="form_check.js"></script>
+    <style>
+      span.err {
+        color: red;
+        padding-left: 5px;
+      }
+      .green {
+        color: green;
+      }
+      .red {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tbody>
+        <tr>
+          <td>Wiersz 1</td>
+        </tr>
+        <tr>
+          <td>Wiersz 2</td>
+        </tr>
+        <tr>
+          <td>Wiersz 3</td>
+        </tr>
+        <tr>
+          <td>Wiersz 4</td>
+        </tr>
+        <tr>
+          <td>Wiersz 5</td>
+        </tr>
+        <tr>
+          <td>Wiersz 6</td>
+        </tr>
+        <tr>
+          <td>Wiersz 7</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <form name="dane_osobowe">
+      <table border="0">
+        <tr>
+          <td>Imię</td>
+          <td>
+            <input type="text" name="imie" /><span
+              class="err"
+              id="e_imie"
+            ></span>
+          </td>
+        </tr>
+        <tr>
+          <td>Nazwisko</td>
+          <td>
+            <input type="text" name="nazwisko" /><span
+              class="err"
+              id="e_nazwisko"
+            ></span>
+          </td>
+        </tr>
+        <tr>
+          <td>Płeć</td>
+          <td>
+            <input
+              name="plec"
+              value="k"
+              checked
+              type="radio"
+              onclick="showElement('NazwiskoPanienskie', 'labelNP')"
+            />kobieta<br />
+            <input
+              name="plec"
+              value="m"
+              type="radio"
+              onclick="hideElement('NazwiskoPanienskie', 'labelNP')"
+            />mężczyzna
+          </td>
+        </tr>
+        <tr>
+          <td id="labelNP">N.panieńskie</td>
+          <td>
+            <span id="NazwiskoPanienskie" style="visibility: visible">
+              <input type="text" name="nazwisko_p"
+            /></span>
+          </td>
+        </tr>
+        <tr>
+          <td>E-mail</td>
+          <td><input type="text" name="email" /></td>
+        </tr>
+        <tr>
+          <td width="200">Kod pocztowy</td>
+          <td>
+            <input type="text" name="kod" onkeyup="checkZIPCodeRegEx(this)" />
+            <b id="kod" class="none"></b>
+          </td>
+        </tr>
+        <tr>
+          <td>Ulica/Osiedle</td>
+          <td><input type="text" name="ulica" /></td>
+        </tr>
+        <tr>
+          <td>Miasto</td>
+          <td><input type="text" name="miasto" /></td>
+        </tr>
+        <tr>
+          <td>Uwagi</td>
+          <td>
+            <textarea rows="5" cols="15" name="uwagi"></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center">
+            <input
+              type="button"
+              value="Przeslij"
+              onclick="validate(this.form)"
+            />
+          </td>
+        </tr>
+      </table>
+    </form>
+        <script>
+        var sib = document.getElementsByTagName("tr")[0];
+        alterRows(1,sib);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+<!ELEMENT zajecia (nazwa, studenci, termin, sala)>
+<!ELEMENT nazwa (#PCDATA)>
+<!ELEMENT studenci (student+)>
+<!ELEMENT student (nazwisko, imie, email)>
+<!ELEMENT nazwisko (#PCDATA)>
+<!ELEMENT imie (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT termin (#PCDATA)>
+<!ELEMENT sala (#PCDATA)>

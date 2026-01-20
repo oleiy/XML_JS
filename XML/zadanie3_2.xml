@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE semestr [
+    <!ELEMENT semestr (opis, (dni_tygodnia | zjazdy))>
+    <!ELEMENT opis (#PCDATA)> <!ELEMENT dni_tygodnia (dzien+)>
+    <!ELEMENT dzien (nazwa_dnia, zajecia*)>
+    <!ELEMENT nazwa_dnia (#PCDATA)>
+
+    <!ELEMENT zjazdy (zjazd+)>
+    <!ELEMENT zjazd (data_zjazdu, dzien+)>
+    <!ELEMENT data_zjazdu (#PCDATA)>
+
+    <!ELEMENT zajecia (godzina, przedmiot, sala)>
+    <!ATTLIST zajecia 
+        forma (wyklad | laboratorium | cwiczenia | projekt | seminarium) #REQUIRED
+        tydzien (parzysty | nieparzysty | kazdy) "kazdy"> <!ELEMENT godzina (#PCDATA)>
+    <!ELEMENT przedmiot (#PCDATA)>
+    <!ELEMENT sala (#PCDATA)>
+]>
+
+<semestr>
+    <opis>Rok akademicki 2025/2026, semestr zimowy</opis>
+    
+    <dni_tygodnia>
+        <dzien>
+            <nazwa_dnia>Poniedziałek</nazwa_dnia>
+            <zajecia forma="wyklad" tydzien="kazdy">
+                <godzina>08:15 - 09:45</godzina>
+                <przedmiot>Programowanie</przedmiot>
+                <sala>A1</sala>
+            </zajecia>
+            <zajecia forma="laboratorium" tydzien="parzysty">
+                <godzina>10:00 - 11:30</godzina>
+                <przedmiot>Bazy Danych</przedmiot>
+                <sala>L120</sala>
+            </zajecia>
+        </dzien>
+    </dni_tygodnia>
+</semestr>

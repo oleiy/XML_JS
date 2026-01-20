@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE stacje [
+    <!ELEMENT stacje (radio*)>
+    <!ELEMENT radio (nazwa, zakresStereo+, zakresMono?)>
+    <!ELEMENT nazwa (#PCDATA)>
+    <!ELEMENT zakresStereo (#PCDATA)>
+    <!ELEMENT zakresMono (#PCDATA)>
+]>
+
+<stacje>
+    <radio>
+        <nazwa>Radio Rzeszów</nazwa>
+        <zakresStereo>102.1</zakresStereo>
+        <zakresMono>800 AM</zakresMono>
+    </radio>
+</stacje>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osoba id="123" plec="kobieta">
+    <dane_podstawowe>
+        <imie>Anna</imie>
+        <nazwisko>Nowak</nazwisko>
+    </dane_podstawowe>
+    <urodzenie>
+        <data>1995-05-20</data>
+        <miejsce>Rzeszów</miejsce>
+    </urodzenie>
+    <zatrudnienie>
+        <data_rozpoczecia>2020-01-01</data_rozpoczecia>
+        <miejsce_pracy>Uniwersytet Rzeszowski</miejsce_pracy>
+    </zatrudnienie>
+</osoba>

@@ -1,0 +1,5 @@
+<!ELEMENT płytoteka (album*)>
+<!ELEMENT album (tytuł?, wykonawca?, nagrania?)>
+<!ELEMENT nagrania (tytuł+)>
+<!ELEMENT tytuł (#PCDATA)>
+<!ELEMENT wykonawca (#PCDATA)>

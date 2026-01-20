@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Laboratorium 3 i 4 - Zadania</title>
+  </head>
+  <body>
+    <h1>Laboratorium 3</h1>
+    <section>
+      <h3>Zad 3.1: getElementById</h3>
+      <form onsubmit="return validate31()">
+        <input type="text" id="input31" placeholder="Nie zostawiaj pustego" />
+        <button type="submit">Wyślij</button>
+      </form>
+    </section>
+    <section>
+      <h3>Zad 3.2: document.forms</h3>
+      <form name="form32" onsubmit="return validate32()">
+        <input type="text" name="pole32" placeholder="Nie zostawiaj pustego" />
+        <button type="submit">Wyślij</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Zad 3.3 i 3.8: Automatyczna walidacja</h3>
+      <form>
+        <input type="text" required placeholder="Pole niepuste (3.3)" />
+        <input
+          type="number"
+          min="1"
+          max="5"
+          required
+          placeholder="Liczba 1-5 (3.8)"
+        />
+        <button type="submit">Wyślij</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Zad 3.4 i 3.5: Walidacja Email</h3>
+      <form onsubmit="return validateEmail()">
+        <input type="text" id="emailInput" placeholder="Wpisz email" />
+        <button type="submit">Waliduj</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Zad 3.6 i 3.7: Zakres 1-5</h3>
+      <form id="form36">
+        <input type="text" id="input36" placeholder="Liczba 1-5" />
+        <button type="button" onclick="validate3637()">Waliduj i Wyślij</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Zad 3.9 i 3.10: Focus & Select</h3>
+      <input type="text" id="focusInput" value="Kliknij przyciski poniżej" />
+      <button onclick="document.getElementById('focusInput').focus()">
+        Focus
+      </button>
+      <button onclick="document.getElementById('focusInput').select()">
+        Select
+      </button>
+    </section>
+
+    <section>
+      <h3>Zad 3.11 - 3.13: Wybór wartości</h3>
+      <p>
+        Radio: <input type="radio" name="r" value="A" id="r1" /> A
+        <input type="radio" name="r" value="B" id="r2" /> B
+      </p>
+      <p>
+        Checkbox: <input type="checkbox" id="c1" value="Opcja1" /> 1
+        <input type="checkbox" id="c2" value="Opcja2" /> 2
+      </p>
+      <p>
+        Select:
+        <select id="s1">
+          <option value="V1">Wartość 1</option>
+          <option value="V2">Wartość 2</option>
+        </select>
+      </p>
+      <button onclick="readValues()">Odczytaj wybrane</button>
+      <div id="controlsOutput"></div>
+    </section>
+
+    <hr />
+    <h1>Laboratorium 4</h1>
+
+    <section>
+      <h3>Zad 4.1 i 4.2: Dodawanie pisemne</h3>
+      <input type="number" id="numA" placeholder="Liczba a" />
+      <input type="number" id="numB" placeholder="Liczba b" />
+      <button onclick="dodawaniePisemne()">Oblicz</button>
+      <div id="mathOutput" class="output-box"></div>
+    </section>
+
+    <script>
+      function validate31() {
+        let val = document.getElementById("input31").value;
+        if (val === "") {
+          alert("Pole 3.1 nie może być puste!");
+          return false;
+        }
+        return true;
+      }
+
+      function validate32() {
+        let val = document.forms["form32"]["pole32"].value;
+        if (val === "") {
+          alert("Pole 3.2 nie może być puste!");
+          return false;
+        }
+        return true;
+      }
+
+      function validateEmail() {
+        let email = document.getElementById("emailInput").value;
+        if (email.indexOf("@") <= 0) {
+          alert("Błąd: Brak @");
+          return false;
+        }
+        let regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!regex.test(email)) {
+          alert("Profesjonalna walidacja: Niepoprawny format email!");
+          return false;
+        }
+        alert("Email poprawny");
+        return true;
+      }
+
+      function validate3637() {
+        let f = document.getElementById("form36");
+        let v = document.getElementById("input36").value;
+        let n = parseInt(v);
+        if (isNaN(n) || n < 1 || n > 5) {
+          alert("Wartość musi być od 1 do 5. Resetowanie...");
+          f.reset();
+        } else {
+          alert("Dane poprawne. Wysyłanie przez funkcję...");
+          f.submit();
+        }
+      }
+
+      function readValues() {
+        let r =
+          document.querySelector('input[name="r"]:checked')?.value || "Brak";
+        let c1 = document.getElementById("c1").checked
+          ? "Checkbox 1 zaznaczony"
+          : "";
+        let c2 = document.getElementById("c2").checked
+          ? "Checkbox 2 zaznaczony"
+          : "";
+        let s = document.getElementById("s1").value;
+        document.getElementById(
+          "controlsOutput"
+        ).innerText = `Radio: ${r} | ${c1} ${c2} | Select: ${s}`;
+      }
+
+      function dodawaniePisemne() {
+        let aStr = document.getElementById("numA").value;
+        let bStr = document.getElementById("numB").value;
+        if (!aStr || !bStr) return;
+
+        let maxLen = Math.max(aStr.length, bStr.length);
+        let a = aStr.padStart(maxLen, "0");
+        let b = bStr.padStart(maxLen, "0");
+
+        let carries = "";
+        let carry = 0;
+        let result = "";
+
+        for (let i = maxLen - 1; i >= 0; i--) {
+          let sum = parseInt(a[i]) + parseInt(b[i]) + carry;
+          carry = sum >= 10 ? 1 : 0;
+          result = (sum % 10) + result;
+          carries = (carry > 0 ? carry : " ") + carries;
+        }
+        if (carry > 0) result = carry + result;
+
+        let output = `  ${carries.slice(0, -1)}\n`;
+        output += `  ${aStr.padStart(result.length, " ")}\n`;
+        output += `+ ${bStr.padStart(result.length, " ")}\n`;
+        output += "-".repeat(result.length + 2) + "\n";
+        output += `  ${result}`;
+
+        document.getElementById("mathOutput").innerText = output;
+      }
+    </script>
+  </body>
+</html>

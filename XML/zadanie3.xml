@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<katalog nazwa="MojeDokumenty">
+    <info_sumaryczne>
+        <rozmiar jedn="MB">150</rozmiar>
+        <czas_utworzenia>2024-01-10 12:00</czas_utworzenia>
+        <ilosc_plikow>2</ilosc_plikow>
+        <ilosc_podkatalogow>1</ilosc_podkatalogow>
+    </info_sumaryczne>
+    <pliki>
+        <plik nazwa="notatki.txt" rozmiar="10KB" atrybuty="read-only" />
+        <plik nazwa="zdjecie.jpg" rozmiar="2MB" atrybuty="archive" />
+    </pliki>
+    <podkatalogi>
+        <katalog nazwa="Studia">
+            <plik nazwa="projekt.xml" rozmiar="5KB" />
+        </katalog>
+    </podkatalogi>
+</katalog>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="walidation.js"></script>
+</head>
+<body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Formularz Studencki</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="skrypt.js"></script>
+</head>
+<body>
+    <form name="formularz" action="mailto:amen@ur.edu.pl" method="post" enctype="text/plain" onreset="return confirmClear()">
+        <table>
+            <tr>
+                <td>Imię:</td>
+                <td><input type="text" name="imie"> <span id="e_imie" class="err"></span></td>
+            </tr>
+            <tr>
+                <td>Nazwisko:</td>
+                <td><input type="text" name="nazwisko"> <span id="e_nazwisko" class="err"></span></td>
+            </tr>
+            <tr>
+                <td>Data (dd-mm-rrrr):</td>
+                <td><input type="text" name="data"> <span id="e_data" class="err"></span></td>
+            </tr>
+            <tr>
+                <td>PESEL:</td>
+                <td><input type="text" name="pesel"> <span id="e_pesel" class="err"></span></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="button" value="Prześlij" onclick="validate(this.form)">
+                    <input type="reset" value="Wyczyść">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
+</body>
+</html>

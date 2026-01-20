@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<państwa>
+    <państwo>
+        <nazwa>Polska</nazwa>
+        <stolica>Warszawa</stolica>
+        <obszar>312680</obszar>
+        <ludność>38456785</ludność>
+        <główne_miasta>Wrocław</główne_miasta>
+        <główne_miasta>Szczecin</główne_miasta>
+        <główne_rzeki>Odra</główne_rzeki>
+        <główne_rzeki>Wisła</główne_rzeki>
+    </państwo>
+    <państwo>
+        <nazwa>Niemcy</nazwa>
+        <stolica>Berlin</stolica>
+        <obszar>356910</obszar>
+        <ludność>81700000</ludność>
+        <główne_miasta>Monachium</główne_miasta>
+        <główne_miasta>Berlin</główne_miasta>
+        <główne_rzeki>Ren</główne_rzeki>
+    </państwo>
+    <państwo>
+        <nazwa>Czechy</nazwa>
+        <stolica>Praga</stolica>
+        <obszar>78703</obszar>
+        <ludność>10300000</ludność>
+        <główne_miasta>Pilzno</główne_miasta>
+        <główne_rzeki>Wełtawa</główne_rzeki>
+    </państwo>
+</państwa>

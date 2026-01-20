@@ -1,0 +1,38 @@
+zajecia {
+    display: block;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+nazwa {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    color: darkblue;
+    margin-bottom: 10px;
+}
+
+studenci {
+    display: block;
+    margin: 15px 0;
+}
+
+student {
+    display: block;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 5px;
+    background-color: #f9f9f9;
+}
+
+nazwisko, imie, email {
+    display: block; /* Każda dana o studencie w nowej linii */
+}
+
+nazwisko { font-weight: bold; }
+
+termin, sala {
+    display: block;
+    font-style: italic;
+    margin-top: 5px;
+}

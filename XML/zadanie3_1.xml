@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="zadanie3_1.css"?>
+<!DOCTYPE zajecia SYSTEM "zadanie3_1.dtd">
+<zajecia>
+    <nazwa>Programowanie Webowe</nazwa>
+    <studenci>
+        <student>
+            <nazwisko>Kowalski</nazwisko>
+            <imie>Jan</imie>
+            <email>j.kowalski@student.pl</email>
+        </student>
+        <student>
+            <nazwisko>Nowak</nazwisko>
+            <imie>Anna</imie>
+            <email>a.nowak@student.pl</email>
+        </student>
+    </studenci>
+    <termin>Poniedziałek 08:00</termin>
+    <sala>L120</sala>
+</zajecia>

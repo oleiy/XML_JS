@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rozklad_jazdy relacja="Siedlce – Warszawa Zachodnia">
+    <pociag>
+        <odjazd>04:45</odjazd>
+        <przyjazd>06:30</przyjazd>
+        <kursuje>Codziennie</kursuje>
+        <rodzaj>Osobowy</rodzaj>
+    </pociag>
+    <pociag>
+        <odjazd>07:29</odjazd>
+        <przyjazd>08:55</przyjazd>
+        <kursuje>Codziennie</kursuje>
+        <rodzaj>Pośpieszny</rodzaj>
+    </pociag>
+</rozklad_jazdy>
